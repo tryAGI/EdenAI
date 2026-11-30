@@ -44,6 +44,7 @@ namespace EdenAI
         /// * `hour` - Hour<br/>
         /// * `char` - Characters<br/>
         /// * `token` - Token<br/>
+        /// * `credit` - Credit<br/>
         /// * `exec_time` - Execution Time<br/>
         /// * `unknown` - Unknown
         /// </summary>
@@ -108,6 +109,7 @@ namespace EdenAI
         /// * `hour` - Hour<br/>
         /// * `char` - Characters<br/>
         /// * `token` - Token<br/>
+        /// * `credit` - Credit<br/>
         /// * `exec_time` - Execution Time<br/>
         /// * `unknown` - Unknown
         /// </param>

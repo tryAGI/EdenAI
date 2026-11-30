@@ -15,6 +15,7 @@ namespace EdenAI
     /// * `hour` - Hour<br/>
     /// * `char` - Characters<br/>
     /// * `token` - Token<br/>
+    /// * `credit` - Credit<br/>
     /// * `exec_time` - Execution Time<br/>
     /// * `unknown` - Unknown
     /// </summary>
@@ -24,6 +25,10 @@ namespace EdenAI
         ///
         /// </summary>
         Char,
+        /// <summary>
+        ///
+        /// </summary>
+        Credit,
         /// <summary>
         ///
         /// </summary>
@@ -87,6 +92,7 @@ namespace EdenAI
             return value switch
             {
                 PriceUnitTypeEnum.Char => "char",
+                PriceUnitTypeEnum.Credit => "credit",
                 PriceUnitTypeEnum.ExecTime => "exec_time",
                 PriceUnitTypeEnum.File => "file",
                 PriceUnitTypeEnum.Free => "free",
@@ -110,6 +116,7 @@ namespace EdenAI
             return value switch
             {
                 "char" => PriceUnitTypeEnum.Char,
+                "credit" => PriceUnitTypeEnum.Credit,
                 "exec_time" => PriceUnitTypeEnum.ExecTime,
                 "file" => PriceUnitTypeEnum.File,
                 "free" => PriceUnitTypeEnum.Free,
