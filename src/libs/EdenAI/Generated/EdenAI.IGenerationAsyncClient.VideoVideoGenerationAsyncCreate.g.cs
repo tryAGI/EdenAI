@@ -26,15 +26,6 @@ namespace EdenAI
         /// |**bytedance**|**seedance-1-0-pro-250528**|`v3`|2.5 (per 1000000 token)|1 token<br/>
         /// |**bytedance**|**seedance-1-0-pro-fast-251015**|`v3`|1.0 (per 1000000 token)|1 token<br/>
         /// |**bytedance**|**seedance-1-5-pro-251215**|`v3`|1.2 (per 1000000 token)|1 token<br/>
-        /// |**openai**|-|`v1`|5.0 (per 1 request)|1 request<br/>
-        /// |**openai**|**sora-2**|`v1`|`1280x720`|0.1 (per 1 seconde)|1 seconde<br/>
-        /// |**openai**|**sora-2-pro**|`v1`|`720x1280`|0.3 (per 1 seconde)|1 seconde<br/>
-        /// |**openai**|**sora-2-pro**|`v1`|`1280x720`|0.3 (per 1 seconde)|1 seconde<br/>
-        /// |**openai**|**sora-2-pro**|`v1`|`1024x1792`|0.5 (per 1 seconde)|1 seconde<br/>
-        /// |**openai**|**sora-2-pro**|`v1`|`1792x1024`|0.5 (per 1 seconde)|1 seconde<br/>
-        /// |**openai**|**sora-2-pro**|`v1`|`1080x1920`|0.7 (per 1 seconde)|1 seconde<br/>
-        /// |**openai**|**sora-2-pro**|`v1`|`1920x1080`|0.7 (per 1 seconde)|1 seconde<br/>
-        /// |**openai**|**sora-2**|`v1`|`720x1280`|0.1 (per 1 seconde)|1 seconde<br/>
         /// |**pixverse**|-|`v2`|0.004 (per 1 token)|None token<br/>
         /// |**pixverse**|**v6**|`v2`|0.004 (per 1 token)|None token<br/>
         /// |**pixverse**|**c1**|`v2`|0.004 (per 1 token)|None token<br/>
@@ -296,7 +287,6 @@ namespace EdenAI
         /// |----|-----|<br/>
         /// |**minimax**|`MiniMax-Hailuo-2.3`|<br/>
         /// |**bytedance**|`seedance-1-5-pro-251215`|<br/>
-        /// |**openai**|`sora-2`|<br/>
         /// |**pixverse**|`v6`|<br/>
         /// |**pruna**|`p-video`|<br/>
         /// |**xai**|`grok-imagine-video-1.5`|<br/>
@@ -333,15 +323,6 @@ namespace EdenAI
         /// |**bytedance**|**seedance-1-0-pro-250528**|`v3`|2.5 (per 1000000 token)|1 token<br/>
         /// |**bytedance**|**seedance-1-0-pro-fast-251015**|`v3`|1.0 (per 1000000 token)|1 token<br/>
         /// |**bytedance**|**seedance-1-5-pro-251215**|`v3`|1.2 (per 1000000 token)|1 token<br/>
-        /// |**openai**|-|`v1`|5.0 (per 1 request)|1 request<br/>
-        /// |**openai**|**sora-2**|`v1`|`1280x720`|0.1 (per 1 seconde)|1 seconde<br/>
-        /// |**openai**|**sora-2-pro**|`v1`|`720x1280`|0.3 (per 1 seconde)|1 seconde<br/>
-        /// |**openai**|**sora-2-pro**|`v1`|`1280x720`|0.3 (per 1 seconde)|1 seconde<br/>
-        /// |**openai**|**sora-2-pro**|`v1`|`1024x1792`|0.5 (per 1 seconde)|1 seconde<br/>
-        /// |**openai**|**sora-2-pro**|`v1`|`1792x1024`|0.5 (per 1 seconde)|1 seconde<br/>
-        /// |**openai**|**sora-2-pro**|`v1`|`1080x1920`|0.7 (per 1 seconde)|1 seconde<br/>
-        /// |**openai**|**sora-2-pro**|`v1`|`1920x1080`|0.7 (per 1 seconde)|1 seconde<br/>
-        /// |**openai**|**sora-2**|`v1`|`720x1280`|0.1 (per 1 seconde)|1 seconde<br/>
         /// |**pixverse**|-|`v2`|0.004 (per 1 token)|None token<br/>
         /// |**pixverse**|**v6**|`v2`|0.004 (per 1 token)|None token<br/>
         /// |**pixverse**|**c1**|`v2`|0.004 (per 1 token)|None token<br/>
@@ -603,7 +584,6 @@ namespace EdenAI
         /// |----|-----|<br/>
         /// |**minimax**|`MiniMax-Hailuo-2.3`|<br/>
         /// |**bytedance**|`seedance-1-5-pro-251215`|<br/>
-        /// |**openai**|`sora-2`|<br/>
         /// |**pixverse**|`v6`|<br/>
         /// |**pruna**|`p-video`|<br/>
         /// |**xai**|`grok-imagine-video-1.5`|<br/>
@@ -640,15 +620,6 @@ namespace EdenAI
         /// |**bytedance**|**seedance-1-0-pro-250528**|`v3`|2.5 (per 1000000 token)|1 token<br/>
         /// |**bytedance**|**seedance-1-0-pro-fast-251015**|`v3`|1.0 (per 1000000 token)|1 token<br/>
         /// |**bytedance**|**seedance-1-5-pro-251215**|`v3`|1.2 (per 1000000 token)|1 token<br/>
-        /// |**openai**|-|`v1`|5.0 (per 1 request)|1 request<br/>
-        /// |**openai**|**sora-2**|`v1`|`1280x720`|0.1 (per 1 seconde)|1 seconde<br/>
-        /// |**openai**|**sora-2-pro**|`v1`|`720x1280`|0.3 (per 1 seconde)|1 seconde<br/>
-        /// |**openai**|**sora-2-pro**|`v1`|`1280x720`|0.3 (per 1 seconde)|1 seconde<br/>
-        /// |**openai**|**sora-2-pro**|`v1`|`1024x1792`|0.5 (per 1 seconde)|1 seconde<br/>
-        /// |**openai**|**sora-2-pro**|`v1`|`1792x1024`|0.5 (per 1 seconde)|1 seconde<br/>
-        /// |**openai**|**sora-2-pro**|`v1`|`1080x1920`|0.7 (per 1 seconde)|1 seconde<br/>
-        /// |**openai**|**sora-2-pro**|`v1`|`1920x1080`|0.7 (per 1 seconde)|1 seconde<br/>
-        /// |**openai**|**sora-2**|`v1`|`720x1280`|0.1 (per 1 seconde)|1 seconde<br/>
         /// |**pixverse**|-|`v2`|0.004 (per 1 token)|None token<br/>
         /// |**pixverse**|**v6**|`v2`|0.004 (per 1 token)|None token<br/>
         /// |**pixverse**|**c1**|`v2`|0.004 (per 1 token)|None token<br/>
@@ -910,7 +881,6 @@ namespace EdenAI
         /// |----|-----|<br/>
         /// |**minimax**|`MiniMax-Hailuo-2.3`|<br/>
         /// |**bytedance**|`seedance-1-5-pro-251215`|<br/>
-        /// |**openai**|`sora-2`|<br/>
         /// |**pixverse**|`v6`|<br/>
         /// |**pruna**|`p-video`|<br/>
         /// |**xai**|`grok-imagine-video-1.5`|<br/>
