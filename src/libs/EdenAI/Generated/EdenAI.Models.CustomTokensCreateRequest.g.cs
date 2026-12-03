@@ -71,12 +71,6 @@ namespace EdenAI
         public object? DefaultTags { get; set; }
 
         /// <summary>
-        ///
-        /// </summary>
-        [global::System.Text.Json.Serialization.JsonPropertyName("team")]
-        public string? Team { get; set; }
-
-        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -115,7 +109,6 @@ namespace EdenAI
         /// <param name="defaultTags">
         /// Tags added to every call made with this key. A tag the call sends itself wins on the same key.
         /// </param>
-        /// <param name="team"></param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -128,8 +121,7 @@ namespace EdenAI
             string? balanceResetAmount,
             global::EdenAI.BalanceResetPeriodEnum? balanceResetPeriod,
             int? budgetAlertPercent,
-            object? defaultTags,
-            string? team)
+            object? defaultTags)
         {
             this.Name = name ?? throw new global::System.ArgumentNullException(nameof(name));
             this.TokenType = tokenType;
@@ -140,7 +132,6 @@ namespace EdenAI
             this.BalanceResetPeriod = balanceResetPeriod;
             this.BudgetAlertPercent = budgetAlertPercent;
             this.DefaultTags = defaultTags;
-            this.Team = team;
         }
 
         /// <summary>
