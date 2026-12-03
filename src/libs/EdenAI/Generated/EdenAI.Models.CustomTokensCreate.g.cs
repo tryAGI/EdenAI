@@ -71,10 +71,11 @@ namespace EdenAI
         public object? DefaultTags { get; set; }
 
         /// <summary>
-        ///
+        /// Included only in responses
         /// </summary>
+        /// <default>default!</default>
         [global::System.Text.Json.Serialization.JsonPropertyName("team")]
-        public string? Team { get; set; }
+        public string Team { get; set; } = default!;
 
         /// <summary>
         /// Additional properties that are not explicitly defined in the schema
@@ -115,7 +116,9 @@ namespace EdenAI
         /// <param name="defaultTags">
         /// Tags added to every call made with this key. A tag the call sends itself wins on the same key.
         /// </param>
-        /// <param name="team"></param>
+        /// <param name="team">
+        /// Included only in responses
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -129,7 +132,7 @@ namespace EdenAI
             global::EdenAI.BalanceResetPeriodEnum? balanceResetPeriod,
             int? budgetAlertPercent,
             object? defaultTags,
-            string? team)
+            string team = default!)
         {
             this.Name = name ?? throw new global::System.ArgumentNullException(nameof(name));
             this.TokenType = tokenType;
@@ -148,6 +151,18 @@ namespace EdenAI
         /// </summary>
         public CustomTokensCreate()
         {
+        }
+
+        /// <summary>
+        /// Creates a new <see cref="CustomTokensCreate"/> from its single non-const required field,
+        /// hardcoding any const discriminator fields.
+        /// </summary>
+        public static CustomTokensCreate FromName(string name)
+        {
+            return new CustomTokensCreate
+            {
+                Name = name,
+            };
         }
 
     }

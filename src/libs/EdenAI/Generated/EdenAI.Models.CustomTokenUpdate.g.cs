@@ -74,10 +74,11 @@ namespace EdenAI
         public object? DefaultTags { get; set; }
 
         /// <summary>
-        ///
+        /// Included only in responses
         /// </summary>
+        /// <default>default!</default>
         [global::System.Text.Json.Serialization.JsonPropertyName("team")]
-        public string? Team { get; set; }
+        public string Team { get; set; } = default!;
 
         /// <summary>
         /// Additional properties that are not explicitly defined in the schema
@@ -111,12 +112,14 @@ namespace EdenAI
         /// <param name="defaultTags">
         /// Tags added to every call made with this key. A tag the call sends itself wins on the same key.
         /// </param>
-        /// <param name="team"></param>
         /// <param name="name">
         /// The token name<br/>
         /// Included only in responses
         /// </param>
         /// <param name="tokenType">
+        /// Included only in responses
+        /// </param>
+        /// <param name="team">
         /// Included only in responses
         /// </param>
 #if NET7_0_OR_GREATER
@@ -130,9 +133,9 @@ namespace EdenAI
             global::EdenAI.BalanceResetPeriodEnum? balanceResetPeriod,
             int? budgetAlertPercent,
             object? defaultTags,
-            string? team,
             string name = default!,
-            global::EdenAI.TokenTypeEnum tokenType = default!)
+            global::EdenAI.TokenTypeEnum tokenType = default!,
+            string team = default!)
         {
             this.Name = name;
             this.TokenType = tokenType;
