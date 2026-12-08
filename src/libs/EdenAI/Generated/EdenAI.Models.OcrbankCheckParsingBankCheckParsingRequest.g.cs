@@ -94,7 +94,7 @@ namespace EdenAI
         public string? FilePassword { get; set; }
 
         /// <summary>
-        /// Boolean value to specify weather to convert the doc/docx files to pdf format to be accepted by a majority of the providers<br/>
+        /// No longer available: doc/docx files are not converted to pdf. A doc/docx file sent with this set to true is refused with a 400, any other file is unaffected. Send a pdf file instead.<br/>
         /// Default Value: false
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("convert_to_pdf")]
@@ -161,7 +161,7 @@ namespace EdenAI
         /// If your PDF file has a password, you can pass it here!
         /// </param>
         /// <param name="convertToPdf">
-        /// Boolean value to specify weather to convert the doc/docx files to pdf format to be accepted by a majority of the providers<br/>
+        /// No longer available: doc/docx files are not converted to pdf. A doc/docx file sent with this set to true is refused with a 400, any other file is unaffected. Send a pdf file instead.<br/>
         /// Default Value: false
         /// </param>
 #if NET7_0_OR_GREATER
