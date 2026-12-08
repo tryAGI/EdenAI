@@ -1251,7 +1251,7 @@ namespace EdenAI
         /// Default Value: invoice
         /// </param>
         /// <param name="convertToPdf">
-        /// Boolean value to specify weather to convert the doc/docx files to pdf format to be accepted by a majority of the providers<br/>
+        /// No longer available: doc/docx files are not converted to pdf. A doc/docx file sent with this set to true is refused with a 400, any other file is unaffected. Send a pdf file instead.<br/>
         /// Default Value: false
         /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
