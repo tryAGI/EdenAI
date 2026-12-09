@@ -22,7 +22,6 @@ namespace EdenAI
         /// |**veryfi**|-|`v8`|`receipt`|0.08 (per 1 file)|1 file<br/>
         /// |**veryfi**|-|`v8`|`invoice`|0.16 (per 1 file)|1 file<br/>
         /// |**eagledoc**|-|`v1`|-|0.03 (per 1 page)|1 page<br/>
-        /// |**extracta**|-|`v1`|-|0.1 (per 1 page)|1 page<br/>
         /// |**openai**|**gpt-4o**|`v1.0`|-|0.04 (per 1 page)|1 page<br/>
         /// &lt;/details&gt;<br/>
         /// &lt;details&gt;&lt;summary&gt;Supported Languages&lt;/summary&gt;<br/>
@@ -192,7 +191,6 @@ namespace EdenAI
         /// |**veryfi**|-|`v8`|`receipt`|0.08 (per 1 file)|1 file<br/>
         /// |**veryfi**|-|`v8`|`invoice`|0.16 (per 1 file)|1 file<br/>
         /// |**eagledoc**|-|`v1`|-|0.03 (per 1 page)|1 page<br/>
-        /// |**extracta**|-|`v1`|-|0.1 (per 1 page)|1 page<br/>
         /// |**openai**|**gpt-4o**|`v1.0`|-|0.04 (per 1 page)|1 page<br/>
         /// &lt;/details&gt;<br/>
         /// &lt;details&gt;&lt;summary&gt;Supported Languages&lt;/summary&gt;<br/>
@@ -362,7 +360,6 @@ namespace EdenAI
         /// |**veryfi**|-|`v8`|`receipt`|0.08 (per 1 file)|1 file<br/>
         /// |**veryfi**|-|`v8`|`invoice`|0.16 (per 1 file)|1 file<br/>
         /// |**eagledoc**|-|`v1`|-|0.03 (per 1 page)|1 page<br/>
-        /// |**extracta**|-|`v1`|-|0.1 (per 1 page)|1 page<br/>
         /// |**openai**|**gpt-4o**|`v1.0`|-|0.04 (per 1 page)|1 page<br/>
         /// &lt;/details&gt;<br/>
         /// &lt;details&gt;&lt;summary&gt;Supported Languages&lt;/summary&gt;<br/>

@@ -49,7 +49,6 @@ namespace EdenAI
         /// |**base64**|`latest`|0.25 (per 1 page)|1 page<br/>
         /// |**veryfi**|`v8`|0.16 (per 1 request)|1 request<br/>
         /// |**mindee**|`v1`|0.1 (per 1 page)|1 page<br/>
-        /// |**extracta**|`v1`|0.1 (per 1 page)|1 page<br/>
         /// &lt;/details&gt;
         /// </summary>
         /// <param name="request"></param>
@@ -79,7 +78,6 @@ namespace EdenAI
         /// |**base64**|`latest`|0.25 (per 1 page)|1 page<br/>
         /// |**veryfi**|`v8`|0.16 (per 1 request)|1 request<br/>
         /// |**mindee**|`v1`|0.1 (per 1 page)|1 page<br/>
-        /// |**extracta**|`v1`|0.1 (per 1 page)|1 page<br/>
         /// &lt;/details&gt;
         /// </summary>
         /// <param name="request"></param>
@@ -720,7 +718,6 @@ namespace EdenAI
         /// |**base64**|`latest`|0.25 (per 1 page)|1 page<br/>
         /// |**veryfi**|`v8`|0.16 (per 1 request)|1 request<br/>
         /// |**mindee**|`v1`|0.1 (per 1 page)|1 page<br/>
-        /// |**extracta**|`v1`|0.1 (per 1 page)|1 page<br/>
         /// &lt;/details&gt;
         /// </summary>
         /// <param name="settings">
