@@ -8,9 +8,7 @@ namespace EdenAI
         /// Rotate a Token's secret<br/>
         /// Rotate a key's secret in place: same key (name, id, budget, guardrail),<br/>
         /// brand-new ``sk-eden`` value. The old value stops working immediately; the new<br/>
-        /// one is returned exactly once. Operates on real ``Token`` rows only — a legacy<br/>
-        /// primary/sandbox key (a JWT in a ``User`` column) is regenerated via<br/>
-        /// MigrateLegacyKey instead. Mutating, so the session access token is required —<br/>
+        /// one is returned exactly once. Mutating, so the session access token is required:<br/>
         /// no API key can rotate itself or others.
         /// </summary>
         /// <param name="name"></param>
@@ -25,9 +23,7 @@ namespace EdenAI
         /// Rotate a Token's secret<br/>
         /// Rotate a key's secret in place: same key (name, id, budget, guardrail),<br/>
         /// brand-new ``sk-eden`` value. The old value stops working immediately; the new<br/>
-        /// one is returned exactly once. Operates on real ``Token`` rows only — a legacy<br/>
-        /// primary/sandbox key (a JWT in a ``User`` column) is regenerated via<br/>
-        /// MigrateLegacyKey instead. Mutating, so the session access token is required —<br/>
+        /// one is returned exactly once. Mutating, so the session access token is required:<br/>
         /// no API key can rotate itself or others.
         /// </summary>
         /// <param name="name"></param>
