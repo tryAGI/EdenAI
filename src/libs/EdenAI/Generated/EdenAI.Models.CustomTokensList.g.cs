@@ -23,9 +23,8 @@ namespace EdenAI
         public string Label { get; set; } = default!;
 
         /// <summary>
-        /// Non-secret display value, e.g. ``sk-eden-live…c5d6``. Owns the<br/>
-        /// legacy-JWT vs hash-row duality so every surface (API, admin, shell) masks<br/>
-        /// the same way. Falls back to the last 4 of a legacy row's stored token.<br/>
+        /// Non-secret display value, e.g. ``sk-eden-live…c5d6``, the same on every<br/>
+        /// surface (API, admin, shell). A key from before ``sk-eden`` has no parts to show.<br/>
         /// Included only in responses
         /// </summary>
         /// <default>default!</default>
@@ -116,20 +115,6 @@ namespace EdenAI
         /// <summary>
         /// Included only in responses
         /// </summary>
-        /// <default>default!</default>
-        [global::System.Text.Json.Serialization.JsonPropertyName("legacy")]
-        public bool Legacy { get; set; } = default!;
-
-        /// <summary>
-        /// Included only in responses
-        /// </summary>
-        /// <default>default!</default>
-        [global::System.Text.Json.Serialization.JsonPropertyName("synthesized")]
-        public bool Synthesized { get; set; } = default!;
-
-        /// <summary>
-        /// Included only in responses
-        /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("key_id")]
         public global::System.Guid? KeyId { get; set; }
 
@@ -188,21 +173,14 @@ namespace EdenAI
         /// Included only in responses
         /// </param>
         /// <param name="masked">
-        /// Non-secret display value, e.g. ``sk-eden-live…c5d6``. Owns the<br/>
-        /// legacy-JWT vs hash-row duality so every surface (API, admin, shell) masks<br/>
-        /// the same way. Falls back to the last 4 of a legacy row's stored token.<br/>
+        /// Non-secret display value, e.g. ``sk-eden-live…c5d6``, the same on every<br/>
+        /// surface (API, admin, shell). A key from before ``sk-eden`` has no parts to show.<br/>
         /// Included only in responses
         /// </param>
         /// <param name="revoked">
         /// Included only in responses
         /// </param>
         /// <param name="created">
-        /// Included only in responses
-        /// </param>
-        /// <param name="legacy">
-        /// Included only in responses
-        /// </param>
-        /// <param name="synthesized">
         /// Included only in responses
         /// </param>
         /// <param name="team">
@@ -228,8 +206,6 @@ namespace EdenAI
             string masked = default!,
             bool revoked = default!,
             global::System.DateTime created = default!,
-            bool legacy = default!,
-            bool synthesized = default!,
             string team = default!)
         {
             this.Name = name ?? throw new global::System.ArgumentNullException(nameof(name));
@@ -247,8 +223,6 @@ namespace EdenAI
             this.BalanceResetPeriod = balanceResetPeriod;
             this.BudgetAlertPercent = budgetAlertPercent;
             this.DefaultTags = defaultTags;
-            this.Legacy = legacy;
-            this.Synthesized = synthesized;
             this.KeyId = keyId;
             this.Team = team;
         }
