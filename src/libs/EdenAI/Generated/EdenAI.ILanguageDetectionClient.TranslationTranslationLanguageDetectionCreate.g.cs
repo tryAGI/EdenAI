@@ -15,6 +15,8 @@ namespace EdenAI
         /// |**modernmt**|-|`1.1.0`|8.0 (per 1000000 char)|1 char<br/>
         /// |**openai**|-|`v1`|20.0 (per 1000000 token)|1 token<br/>
         /// |**openai**|**gpt-4o**|`v1`|10.0 (per 1000000 token)|1 token<br/>
+        /// |**xai**|**grok-4.3**|`v1`|10.0 (per 1000000 token)|1 token<br/>
+        /// |**xai**|-|`v1`|10.0 (per 1000000 token)|1 token<br/>
         /// |**xai**|**grok-2-latest**|`v1`|10.0 (per 1000000 token)|1 token<br/>
         /// |**xai**|**grok-2**|`v1`|10.0 (per 1000000 token)|1 token<br/>
         /// &lt;/details&gt;<br/>
@@ -23,7 +25,7 @@ namespace EdenAI
         /// |Name|Value|<br/>
         /// |----|-----|<br/>
         /// |**openai**|`gpt-4o`|<br/>
-        /// |**xai**|`grok-2-latest`|<br/>
+        /// |**xai**|`grok-4.3`|<br/>
         /// &lt;/details&gt;
         /// </summary>
         /// <param name="request"></param>
@@ -46,6 +48,8 @@ namespace EdenAI
         /// |**modernmt**|-|`1.1.0`|8.0 (per 1000000 char)|1 char<br/>
         /// |**openai**|-|`v1`|20.0 (per 1000000 token)|1 token<br/>
         /// |**openai**|**gpt-4o**|`v1`|10.0 (per 1000000 token)|1 token<br/>
+        /// |**xai**|**grok-4.3**|`v1`|10.0 (per 1000000 token)|1 token<br/>
+        /// |**xai**|-|`v1`|10.0 (per 1000000 token)|1 token<br/>
         /// |**xai**|**grok-2-latest**|`v1`|10.0 (per 1000000 token)|1 token<br/>
         /// |**xai**|**grok-2**|`v1`|10.0 (per 1000000 token)|1 token<br/>
         /// &lt;/details&gt;<br/>
@@ -54,7 +58,7 @@ namespace EdenAI
         /// |Name|Value|<br/>
         /// |----|-----|<br/>
         /// |**openai**|`gpt-4o`|<br/>
-        /// |**xai**|`grok-2-latest`|<br/>
+        /// |**xai**|`grok-4.3`|<br/>
         /// &lt;/details&gt;
         /// </summary>
         /// <param name="request"></param>
@@ -77,6 +81,8 @@ namespace EdenAI
         /// |**modernmt**|-|`1.1.0`|8.0 (per 1000000 char)|1 char<br/>
         /// |**openai**|-|`v1`|20.0 (per 1000000 token)|1 token<br/>
         /// |**openai**|**gpt-4o**|`v1`|10.0 (per 1000000 token)|1 token<br/>
+        /// |**xai**|**grok-4.3**|`v1`|10.0 (per 1000000 token)|1 token<br/>
+        /// |**xai**|-|`v1`|10.0 (per 1000000 token)|1 token<br/>
         /// |**xai**|**grok-2-latest**|`v1`|10.0 (per 1000000 token)|1 token<br/>
         /// |**xai**|**grok-2**|`v1`|10.0 (per 1000000 token)|1 token<br/>
         /// &lt;/details&gt;<br/>
@@ -85,7 +91,7 @@ namespace EdenAI
         /// |Name|Value|<br/>
         /// |----|-----|<br/>
         /// |**openai**|`gpt-4o`|<br/>
-        /// |**xai**|`grok-2-latest`|<br/>
+        /// |**xai**|`grok-4.3`|<br/>
         /// &lt;/details&gt;
         /// </summary>
         /// <param name="settings">
