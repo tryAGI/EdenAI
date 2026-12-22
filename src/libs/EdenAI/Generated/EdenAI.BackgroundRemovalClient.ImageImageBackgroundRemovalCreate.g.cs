@@ -49,7 +49,6 @@ namespace EdenAI
         /// |**api4ai**|`v1.0.0`|5.0 (per 1000 file)|1 file<br/>
         /// |**photoroom**|`v1`|20.0 (per 1000 file)|1 file<br/>
         /// |**sentisight**|`v3.3.1`|0.75 (per 1000 file)|1 file<br/>
-        /// |**stabilityai**|`v2Beta`|0.02 (per 1 request)|1 request<br/>
         /// |**clipdrop**|`v1Beta`|0.5 (per 1 request)|1 request<br/>
         /// |**picsart**|`1.0`|0.04 (per 1 image)|1 image<br/>
         /// &lt;/details&gt;
@@ -81,7 +80,6 @@ namespace EdenAI
         /// |**api4ai**|`v1.0.0`|5.0 (per 1000 file)|1 file<br/>
         /// |**photoroom**|`v1`|20.0 (per 1000 file)|1 file<br/>
         /// |**sentisight**|`v3.3.1`|0.75 (per 1000 file)|1 file<br/>
-        /// |**stabilityai**|`v2Beta`|0.02 (per 1 request)|1 request<br/>
         /// |**clipdrop**|`v1Beta`|0.5 (per 1 request)|1 request<br/>
         /// |**picsart**|`1.0`|0.04 (per 1 image)|1 image<br/>
         /// &lt;/details&gt;
@@ -716,7 +714,6 @@ namespace EdenAI
         /// |**api4ai**|`v1.0.0`|5.0 (per 1000 file)|1 file<br/>
         /// |**photoroom**|`v1`|20.0 (per 1000 file)|1 file<br/>
         /// |**sentisight**|`v3.3.1`|0.75 (per 1000 file)|1 file<br/>
-        /// |**stabilityai**|`v2Beta`|0.02 (per 1 request)|1 request<br/>
         /// |**clipdrop**|`v1Beta`|0.5 (per 1 request)|1 request<br/>
         /// |**picsart**|`1.0`|0.04 (per 1 image)|1 image<br/>
         /// &lt;/details&gt;

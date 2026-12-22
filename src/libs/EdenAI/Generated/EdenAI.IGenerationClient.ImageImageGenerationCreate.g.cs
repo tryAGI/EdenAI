@@ -11,18 +11,6 @@ namespace EdenAI
         /// |----|----|-------|------|-----|------------|<br/>
         /// |**openai**|-|`v1Beta`|`1024x1024`|0.034 (per 1 image)|1 image<br/>
         /// |**openai**|**gpt-image-2**|`v1Beta`|`1024x1024`|0.053 (per 1 image)|1 image<br/>
-        /// |**openai**|**gpt-image-1**|`v1Beta`|`1024x1024`|0.042 (per 1 image)|None image<br/>
-        /// |**openai**|**gpt-image-1.5**|`v1Beta`|`1024x1024`|0.034 (per 1 image)|None image<br/>
-        /// |**openai**|**gpt-image-1-mini**|`v1Beta`|`1024x1024`|0.011 (per 1 image)|None image<br/>
-        /// |**stabilityai**|**stable-diffusion-xl-1024-v1-0**|`v1Beta`|`1024x1024`|15.0 (per 1000 image)|1 image<br/>
-        /// |**stabilityai**|-|`v1Beta`|`1024x1024`|15.0 (per 1000 image)|1 image<br/>
-        /// |**stabilityai**|**stable-diffusion-xl-1024-v1-0**|`v1Beta`|`1152x896`|15.0 (per 1000 image)|1 image<br/>
-        /// |**stabilityai**|**stable-diffusion-xl-1024-v1-0**|`v1Beta`|`896x1152`|15.0 (per 1000 image)|1 image<br/>
-        /// |**stabilityai**|**stable-diffusion-xl-1024-v1-0**|`v1Beta`|`1216x832`|15.0 (per 1000 image)|1 image<br/>
-        /// |**stabilityai**|**stable-diffusion-xl-1024-v1-0**|`v1Beta`|`1344x768`|15.0 (per 1000 image)|1 image<br/>
-        /// |**stabilityai**|**stable-diffusion-xl-1024-v1-0**|`v1Beta`|`768x1344`|15.0 (per 1000 image)|1 image<br/>
-        /// |**stabilityai**|**stable-diffusion-xl-1024-v1-0**|`v1Beta`|`1536x640`|15.0 (per 1000 image)|1 image<br/>
-        /// |**stabilityai**|**stable-diffusion-xl-1024-v1-0**|`v1Beta`|`640x1536`|15.0 (per 1000 image)|1 image<br/>
         /// |**replicate**|**anime-style**|`v1`|`1024x1024`|0.000225 (per 1 exec_time)|1 exec_time<br/>
         /// |**replicate**|**anime-style**|`v1`|`256x256`|0.000225 (per 1 exec_time)|1 exec_time<br/>
         /// |**replicate**|-|`v1`|-|0.000225 (per 1 exec_time)|1 exec_time<br/>
@@ -167,8 +155,7 @@ namespace EdenAI
         /// &lt;details&gt;&lt;summary&gt;Default Models&lt;/summary&gt;<br/>
         /// |Name|Value|<br/>
         /// |----|-----|<br/>
-        /// |**openai**|`gpt-image-1.5`|<br/>
-        /// |**stabilityai**|`stable-diffusion-xl-1024-v1-0`|<br/>
+        /// |**openai**|`gpt-image-2`|<br/>
         /// |**replicate**|`classic`|<br/>
         /// |**leonardo**|`Leonardo Phoenix`|<br/>
         /// |**minimax**|`image-01`|<br/>
@@ -196,18 +183,6 @@ namespace EdenAI
         /// |----|----|-------|------|-----|------------|<br/>
         /// |**openai**|-|`v1Beta`|`1024x1024`|0.034 (per 1 image)|1 image<br/>
         /// |**openai**|**gpt-image-2**|`v1Beta`|`1024x1024`|0.053 (per 1 image)|1 image<br/>
-        /// |**openai**|**gpt-image-1**|`v1Beta`|`1024x1024`|0.042 (per 1 image)|None image<br/>
-        /// |**openai**|**gpt-image-1.5**|`v1Beta`|`1024x1024`|0.034 (per 1 image)|None image<br/>
-        /// |**openai**|**gpt-image-1-mini**|`v1Beta`|`1024x1024`|0.011 (per 1 image)|None image<br/>
-        /// |**stabilityai**|**stable-diffusion-xl-1024-v1-0**|`v1Beta`|`1024x1024`|15.0 (per 1000 image)|1 image<br/>
-        /// |**stabilityai**|-|`v1Beta`|`1024x1024`|15.0 (per 1000 image)|1 image<br/>
-        /// |**stabilityai**|**stable-diffusion-xl-1024-v1-0**|`v1Beta`|`1152x896`|15.0 (per 1000 image)|1 image<br/>
-        /// |**stabilityai**|**stable-diffusion-xl-1024-v1-0**|`v1Beta`|`896x1152`|15.0 (per 1000 image)|1 image<br/>
-        /// |**stabilityai**|**stable-diffusion-xl-1024-v1-0**|`v1Beta`|`1216x832`|15.0 (per 1000 image)|1 image<br/>
-        /// |**stabilityai**|**stable-diffusion-xl-1024-v1-0**|`v1Beta`|`1344x768`|15.0 (per 1000 image)|1 image<br/>
-        /// |**stabilityai**|**stable-diffusion-xl-1024-v1-0**|`v1Beta`|`768x1344`|15.0 (per 1000 image)|1 image<br/>
-        /// |**stabilityai**|**stable-diffusion-xl-1024-v1-0**|`v1Beta`|`1536x640`|15.0 (per 1000 image)|1 image<br/>
-        /// |**stabilityai**|**stable-diffusion-xl-1024-v1-0**|`v1Beta`|`640x1536`|15.0 (per 1000 image)|1 image<br/>
         /// |**replicate**|**anime-style**|`v1`|`1024x1024`|0.000225 (per 1 exec_time)|1 exec_time<br/>
         /// |**replicate**|**anime-style**|`v1`|`256x256`|0.000225 (per 1 exec_time)|1 exec_time<br/>
         /// |**replicate**|-|`v1`|-|0.000225 (per 1 exec_time)|1 exec_time<br/>
@@ -352,8 +327,7 @@ namespace EdenAI
         /// &lt;details&gt;&lt;summary&gt;Default Models&lt;/summary&gt;<br/>
         /// |Name|Value|<br/>
         /// |----|-----|<br/>
-        /// |**openai**|`gpt-image-1.5`|<br/>
-        /// |**stabilityai**|`stable-diffusion-xl-1024-v1-0`|<br/>
+        /// |**openai**|`gpt-image-2`|<br/>
         /// |**replicate**|`classic`|<br/>
         /// |**leonardo**|`Leonardo Phoenix`|<br/>
         /// |**minimax**|`image-01`|<br/>
@@ -381,18 +355,6 @@ namespace EdenAI
         /// |----|----|-------|------|-----|------------|<br/>
         /// |**openai**|-|`v1Beta`|`1024x1024`|0.034 (per 1 image)|1 image<br/>
         /// |**openai**|**gpt-image-2**|`v1Beta`|`1024x1024`|0.053 (per 1 image)|1 image<br/>
-        /// |**openai**|**gpt-image-1**|`v1Beta`|`1024x1024`|0.042 (per 1 image)|None image<br/>
-        /// |**openai**|**gpt-image-1.5**|`v1Beta`|`1024x1024`|0.034 (per 1 image)|None image<br/>
-        /// |**openai**|**gpt-image-1-mini**|`v1Beta`|`1024x1024`|0.011 (per 1 image)|None image<br/>
-        /// |**stabilityai**|**stable-diffusion-xl-1024-v1-0**|`v1Beta`|`1024x1024`|15.0 (per 1000 image)|1 image<br/>
-        /// |**stabilityai**|-|`v1Beta`|`1024x1024`|15.0 (per 1000 image)|1 image<br/>
-        /// |**stabilityai**|**stable-diffusion-xl-1024-v1-0**|`v1Beta`|`1152x896`|15.0 (per 1000 image)|1 image<br/>
-        /// |**stabilityai**|**stable-diffusion-xl-1024-v1-0**|`v1Beta`|`896x1152`|15.0 (per 1000 image)|1 image<br/>
-        /// |**stabilityai**|**stable-diffusion-xl-1024-v1-0**|`v1Beta`|`1216x832`|15.0 (per 1000 image)|1 image<br/>
-        /// |**stabilityai**|**stable-diffusion-xl-1024-v1-0**|`v1Beta`|`1344x768`|15.0 (per 1000 image)|1 image<br/>
-        /// |**stabilityai**|**stable-diffusion-xl-1024-v1-0**|`v1Beta`|`768x1344`|15.0 (per 1000 image)|1 image<br/>
-        /// |**stabilityai**|**stable-diffusion-xl-1024-v1-0**|`v1Beta`|`1536x640`|15.0 (per 1000 image)|1 image<br/>
-        /// |**stabilityai**|**stable-diffusion-xl-1024-v1-0**|`v1Beta`|`640x1536`|15.0 (per 1000 image)|1 image<br/>
         /// |**replicate**|**anime-style**|`v1`|`1024x1024`|0.000225 (per 1 exec_time)|1 exec_time<br/>
         /// |**replicate**|**anime-style**|`v1`|`256x256`|0.000225 (per 1 exec_time)|1 exec_time<br/>
         /// |**replicate**|-|`v1`|-|0.000225 (per 1 exec_time)|1 exec_time<br/>
@@ -537,8 +499,7 @@ namespace EdenAI
         /// &lt;details&gt;&lt;summary&gt;Default Models&lt;/summary&gt;<br/>
         /// |Name|Value|<br/>
         /// |----|-----|<br/>
-        /// |**openai**|`gpt-image-1.5`|<br/>
-        /// |**stabilityai**|`stable-diffusion-xl-1024-v1-0`|<br/>
+        /// |**openai**|`gpt-image-2`|<br/>
         /// |**replicate**|`classic`|<br/>
         /// |**leonardo**|`Leonardo Phoenix`|<br/>
         /// |**minimax**|`image-01`|<br/>
