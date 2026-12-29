@@ -126,6 +126,12 @@ namespace EdenAI
         public string Team { get; set; } = default!;
 
         /// <summary>
+        /// Eden AI tools added to every call made with this key, as the API takes them.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("default_tools")]
+        public object? DefaultTools { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -169,6 +175,9 @@ namespace EdenAI
         /// <param name="keyId">
         /// Included only in responses
         /// </param>
+        /// <param name="defaultTools">
+        /// Eden AI tools added to every call made with this key, as the API takes them.
+        /// </param>
         /// <param name="label">
         /// Included only in responses
         /// </param>
@@ -202,6 +211,7 @@ namespace EdenAI
             int? budgetAlertPercent,
             object? defaultTags,
             global::System.Guid? keyId,
+            object? defaultTools,
             string label = default!,
             string masked = default!,
             bool revoked = default!,
@@ -225,6 +235,7 @@ namespace EdenAI
             this.DefaultTags = defaultTags;
             this.KeyId = keyId;
             this.Team = team;
+            this.DefaultTools = defaultTools;
         }
 
         /// <summary>
